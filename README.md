@@ -95,6 +95,7 @@ Users can upload a car image through the web app and instantly receive a
     Car-Damage-Prediction/
     │
     ├── app.py                  # Streamlit application
+    ├── main.py                 # FastAPI Server
     ├── requirements.txt        # Dependencies
     │
     ├── experiment/             
@@ -137,6 +138,11 @@ pip install -r requirements.txt
 ``` bash
 streamlit run app.py
 ```
+or
+``` bash
+fastapi dev main.py
+```
+
 
 ------------------------------------------------------------------------
 
